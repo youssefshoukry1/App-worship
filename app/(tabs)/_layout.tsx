@@ -33,7 +33,7 @@ export default function TabLayout() {
           ) : null,
       }}>
       <Tabs.Screen
-        name="Category_Hymns"
+        name="index"
         options={{
           title: 'Hymns',
           tabBarIcon: ({ color }) => <Home size={24} color={color} />,
